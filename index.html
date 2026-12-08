@@ -3,25 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chimpano — Legal</title>
+<title>Chimpano — Divulgación científica en vídeo</title>
+<meta name="description" content="Chimpano convierte noticias de ciencia en vídeos verticales con voz y subtítulos y los publica en sus canales con las API oficiales.">
 <style>
+  :root { color-scheme: light dark; }
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
          background: #0f172a; color: #e2e8f0; line-height: 1.65; }
-  main { max-width: 640px; margin: 0 auto; padding: 48px 20px; }
-  h1 { color: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 64px; }
+  .tag { color: #7dd3fc; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  h1 { color: #fff; font-size: 2.2rem; margin: 6px 0 10px; }
+  h2 { color: #fff; font-size: 1.1rem; margin: 30px 0 8px; }
+  p, li { font-size: 1rem; }
+  .lead { font-size: 1.1rem; color: #cbd5e1; }
   a { color: #7dd3fc; }
-  li { margin: 6px 0; }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid #1e293b;
+           color: #94a3b8; font-size: 0.9rem; }
+  .muted { color: #94a3b8; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Chimpano — Legal</h1>
-  <p>Documentos legales de la aplicación Chimpano:</p>
+  <p class="tag">Chimpano</p>
+  <h1>Divulgación científica en vídeo vertical</h1>
+  <p class="lead">Chimpano convierte noticias de ciencia en <strong>shorts verticales</strong> con
+  guion, voz y subtítulos, y los publica en sus propios canales de TikTok, YouTube e Instagram
+  mediante las API oficiales de cada plataforma.</p>
+
+  <h2>Qué hace</h2>
+  <ul>
+    <li>Selecciona noticias de ciencia de fuentes públicas y redacta un guion breve en español.</li>
+    <li>Genera la locución, los subtítulos y los fondos del vídeo de forma automática.</li>
+    <li>Publica el resultado en canales autorizados por su titular, respetando el ritmo y los
+      límites de cada red social.</li>
+  </ul>
+
+  <h2>Integración con TikTok</h2>
+  <p>La conexión se realiza con <strong>TikTok Login Kit</strong> (autorización del titular de la
+  cuenta) y la publicación con la <strong>Content Posting API</strong>. Chimpano no publica nada
+  sin una autorización válida y el acceso puede revocarse en cualquier momento.</p>
+
+  <h2>Legal</h2>
   <ul>
     <li><a href="./terms.html">Términos del Servicio</a></li>
     <li><a href="./privacy.html">Política de Privacidad</a></li>
   </ul>
-  <p>Contacto: <a href="mailto:darwinvegas1@gmail.com">darwinvegas1@gmail.com</a></p>
+
+  <p class="muted">Contacto: <a href="mailto:darwinvegas1@gmail.com">darwinvegas1@gmail.com</a></p>
+
+  <footer>
+    <p>Chimpano · Herramienta de creación y publicación de contenido científico.</p>
+  </footer>
 </main>
 </body>
 </html>
